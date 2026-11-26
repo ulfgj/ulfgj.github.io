@@ -548,7 +548,7 @@ figure.post-figure figcaption {
 /* Hero Section (Clean text container; background moved to viewport-level .home-page-bg) */
 .home-page-bg {
   position: absolute;
-  top: 2rem;
+  top: calc(2rem - 40px);
   left: 50%;
   margin-left: 2rem;
   width: 480px;
@@ -574,7 +574,6 @@ figure.post-figure figcaption {
   position: relative;
   padding: 2.5rem 0 3rem;
   margin-bottom: 2.5rem;
-  border-bottom: 1px solid #eee;
   z-index: 2;
 }
 
