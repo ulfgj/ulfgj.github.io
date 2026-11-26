@@ -4,10 +4,7 @@ Slug: the-ai-dilemma-and-art
 Category: blog
 Tags: 
 
-<figure class="post-figure">
-  <img src="{static}/images/posts/slidebeans-ocean.png" alt="Slidebean Ocean">
-  <figcaption>Image credit: Slidebean / YouTube — Fair use for commentary and criticism.</figcaption>
-</figure>
+![Slidebean Ocean]({static}/images/posts/slidebeans-ocean.png "Slidebean on YouTube")
 
 ## is the ocean art...?
 
@@ -17,5 +14,5 @@ when u tell AI to decide these things for u, then ur detached from the art of it
 
 coding i syntax/grammar in a langauge. if u don't thave to know the syntax for creating something, that' ok. it's just grammar. instead, know the concepts... **understand** the code. **understand** what ur doing. work on that skill. time and effort. then ur an artist.
 
-shout-out to Slidebean for a great video talking about this  
+shout-out to Slidebean for a great video talking about this.  
 [https://www.youtube.com/watch?v=7hl7fTCKE5s](https://www.youtube.com/watch?v=7hl7fTCKE5s)

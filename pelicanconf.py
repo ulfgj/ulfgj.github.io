@@ -66,7 +66,7 @@ EXTRA_PATH_METADATA = {
 
 # Plugins
 PLUGIN_PATHS = ['plugins']
-PLUGINS = ['external_links']
+PLUGINS = ['image_captions', 'external_links']
 
 # Markdown Configuration
 MARKDOWN = {
