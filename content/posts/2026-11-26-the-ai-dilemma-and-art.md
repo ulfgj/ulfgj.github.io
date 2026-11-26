@@ -4,7 +4,10 @@ Slug: the-ai-dilemma-and-art
 Category: blog
 Tags: 
 
-![Slidebean Ocean]({static}/images/posts/slidebeans-ocean.png)
+<figure class="post-figure">
+  <img src="{static}/images/posts/slidebeans-ocean.png" alt="Slidebean Ocean">
+  <figcaption>Image credit: Slidebean / YouTube — Fair use for commentary and criticism.</figcaption>
+</figure>
 
 ## is the ocean art...?
 
