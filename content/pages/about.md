@@ -1,29 +1,8 @@
 Title: about
 Slug: about
-Date: 2014-04-20
+Date: 2026-11-26
 
-<p class="message">
-  Hey there! This page is included as an example. Feel free to customize it for your own use upon downloading. Carry on!
-</p>
+## Ulf Gjerdingen (born April 10, 1979)
+is a bassist from the deep forests of Sweden whose musical journey has carried him far beyond his Nordic roots. For more than 25 years, he has moved effortlessly between scenes and cultures — playing pop with chart-topping artists, diving into Indian classical traditions alongside master musicians, exploring the rich textures of Turkish music, swinging through jazz clubs, ska/punk and gypsy funk in Czech Republic, and busking Manouche jazz on streets across Europe, but always a rocker at heart.
 
-In the novel, *The Strange Case of Dr. Jeykll and Mr. Hyde*, Mr. Poole is Dr. Jekyll's virtuous and loyal butler. Similarly, Poole is an upstanding and effective butler that helps you build Jekyll themes. It's made by [@mdo](https://twitter.com/mdo).
-
-There are currently two themes built on Poole:
-
-* [Hyde](http://hyde.getpoole.com)
-* [Lanyon](http://lanyon.getpoole.com)
-
-Learn more and contribute on [GitHub](https://github.com/poole).
-
-## Setup
-
-Some fun facts about the setup of this project include:
-
-* Built for [Jekyll](http://jekyllrb.com)
-* Developed on GitHub and hosted for free on [GitHub Pages](https://pages.github.com)
-* Coded with [Sublime Text 2](http://sublimetext.com), an amazing code editor
-* Designed and developed while listening to music like [Blood Bros Trilogy](https://soundcloud.com/maddecent/sets/blood-bros-series)
-
-Have questions or suggestions? Feel free to [open an issue on GitHub](https://github.com/poole/issues/new) or [ask me on Twitter](https://twitter.com/mdo).
-
-Thanks for reading!
+He studied composition and double bass at the Leoš Janáček Conservatory in Czech Republic where he refined both his craft and his curiosity. Somewhere along the way — through tours, late-night sessions, and countless stages — he found his way to Belgium, where he continues to shape a musical voice defined by versatility, depth, and a restless appetite for new grooves.
