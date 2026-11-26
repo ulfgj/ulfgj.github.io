@@ -12,7 +12,10 @@ venv/
 ENV/
 env/
 
-# Editor & OS files
+# Temporary & local scratch files
+*.tmp
+*.local.*
+notes.tmp
 .DS_Store
 ._*
 Thumbs.db

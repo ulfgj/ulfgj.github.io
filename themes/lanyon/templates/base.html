@@ -41,6 +41,7 @@
       {% for p in pages %}
       <a class="sidebar-nav-item{% if page is defined and p == page %} active{% endif %}" href="{{ SITEURL }}/{{ p.url }}">{{ p.title }}</a>
       {% endfor %}
+      <a class="sidebar-nav-item{% if output_file and output_file.startswith('blog/') %} active{% endif %}" href="{{ SITEURL }}/blog/">blog</a>
       <a class="sidebar-nav-item{% if output_file == 'archive.html' %} active{% endif %}" href="{{ SITEURL }}/archive.html">archive</a>
     </nav>
     <nav class="social-sidebar-nav">

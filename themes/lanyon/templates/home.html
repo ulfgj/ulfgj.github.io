@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+
+{% block title %}{{ SITENAME }} &middot; {{ TAGLINE }}{% endblock title %}
+
+{% block content %}
+<div class="hero-section">
+  <h1 class="hero-title">Ulf Gjerdingen</h1>
+  <p class="hero-tagline">Bassist &bull; Composer &bull; Sound Explorer</p>
+  <p class="hero-intro">
+    A musician from the Swedish deep forests whose bass has traveled through Indian classical traditions, Turkish textures, Central European gypsy funk, street Manouche jazz, and chart-topping pop stages. Now based in Belgium, crafting a sound built on versatility, depth, and restless groove.
+  </p>
+  <div class="hero-links">
+    <a class="hero-btn primary" href="{{ SITEURL }}/music.html">Music Projects &rarr;</a>
+    <a class="hero-btn secondary" href="{{ SITEURL }}/about.html">Read Bio</a>
+  </div>
+</div>
+
+<div class="home-section">
+  <div class="home-section-header">
+    <h2 class="home-section-title">Music Projects</h2>
+    <a class="home-section-more" href="{{ SITEURL }}/music.html">View all &rarr;</a>
+  </div>
+
+  <div class="home-bands-columns">
+    <div class="home-bands-group">
+      <h3 class="home-bands-subheading">Active Bands</h3>
+      <ul class="home-project-list">
+        <li><strong>Remember That Night</strong></li>
+        <li><strong>FlexAble</strong></li>
+        <li><strong>The Choesels</strong></li>
+      </ul>
+    </div>
+
+    <div class="home-bands-group">
+      <h3 class="home-bands-subheading">Older Bands</h3>
+      <ul class="home-project-list">
+        <li><strong>CCTV Allstars</strong></li>
+        <li><strong>Bůhví</strong></li>
+        <li><strong>Facing West Trio</strong></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="home-section">
+  <div class="home-section-header">
+    <h2 class="home-section-title">From the Blog</h2>
+    <a class="home-section-more" href="{{ SITEURL }}/blog/">All posts ({{ articles|length }}) &rarr;</a>
+  </div>
+
+  <div class="recent-posts">
+    {% for article in articles[:3] %}
+    <article class="recent-post-entry">
+      <span class="recent-post-date">{{ article.date.strftime('%d %b %Y') }}</span>
+      <h3 class="recent-post-title">
+        <a href="{{ SITEURL }}/{{ article.url }}">{{ article.title }}</a>
+      </h3>
+    </article>
+    {% endfor %}
+  </div>
+
+  <div class="home-blog-cta">
+    <a class="home-btn-outline" href="{{ SITEURL }}/blog/">Visit the full Blog Feed &rarr;</a>
+  </div>
+</div>
+{% endblock content %}

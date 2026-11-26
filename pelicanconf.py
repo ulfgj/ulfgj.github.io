@@ -57,7 +57,11 @@ CATEGORY_FEED_RSS = None
 THEME = 'themes/lanyon'
 
 # Direct Templates
-DIRECT_TEMPLATES = ['index', '404', 'archives']
+DIRECT_TEMPLATES = ['home', 'index', '404', 'archives']
+HOME_SAVE_AS = 'index.html'
+HOME_URL = ''
+INDEX_SAVE_AS = 'blog/index.html'
+INDEX_URL = 'blog/'
 PAGINATED_TEMPLATES = {'index': None}
 
 # Static Files
