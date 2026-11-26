@@ -22,10 +22,13 @@ PAGE_SAVE_AS = '{slug}.html'
 DRAFT_URL = 'drafts/{slug}.html'
 DRAFT_SAVE_AS = 'drafts/{slug}.html'
 
-# Disable unused archives
+# Archives
+ARCHIVES_SAVE_AS = 'archive.html'
+ARCHIVES_URL = 'archive.html'
+
+# Disable unused taxonomies
 CATEGORY_SAVE_AS = ''
 CATEGORIES_SAVE_AS = ''
-ARCHIVES_SAVE_AS = ''
 TAGS_SAVE_AS = ''
 TAG_SAVE_AS = ''
 AUTHOR_SAVE_AS = ''
@@ -54,7 +57,7 @@ CATEGORY_FEED_RSS = None
 THEME = 'themes/lanyon'
 
 # Direct Templates
-DIRECT_TEMPLATES = ['index', '404']
+DIRECT_TEMPLATES = ['index', '404', 'archives']
 PAGINATED_TEMPLATES = {'index': None}
 
 # Static Files

@@ -3,7 +3,20 @@
 {% block title %}{{ SITENAME }} &middot; {{ TAGLINE }}{% endblock title %}
 
 {% block content %}
-<div class="posts">
+<div class="view-toggle-bar">
+  <div class="view-toggle" role="group" aria-label="View mode">
+    <button type="button" class="view-btn active" id="view-feed-btn" aria-pressed="true">
+      <svg class="view-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+      <span>latest</span>
+    </button>
+    <button type="button" class="view-btn" id="view-all-btn" aria-pressed="false">
+      <svg class="view-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+      <span>all posts ({{ articles|length }})</span>
+    </button>
+  </div>
+</div>
+
+<div class="posts" id="feed-posts-view">
   {% for article in articles_page.object_list %}
   <div class="post">
     <h1 class="post-title">
@@ -19,7 +32,7 @@
   {% endfor %}
 </div>
 
-<div class="pagination">
+<div class="pagination" id="feed-pagination">
   {% if articles_page.has_next() %}
     {% set next_page_obj = articles_paginator.page(articles_page.next_page_number()) %}
     {% set next_years = [] %}
@@ -46,4 +59,74 @@
     <span class="pagination-item newer">Newer</span>
   {% endif %}
 </div>
+
+<div class="all-posts-view" id="all-posts-view" style="display: none;">
+  <div class="archive-list">
+    {% for article in articles %}
+      {% set year = article.date.year %}
+      {% if loop.first or year != articles[loop.index0 - 1].date.year %}
+        {% if not loop.first %}</div>{% endif %}
+        <h2 class="archive-year">{{ year }}</h2>
+        <div class="archive-year-group">
+      {% endif %}
+      <div class="archive-entry">
+        <span class="archive-date">{{ article.date.strftime('%d %b') }}</span>
+        <a class="archive-link" href="{{ SITEURL }}/{{ article.url }}">{{ article.title }}</a>
+      </div>
+      {% if loop.last %}</div>{% endif %}
+    {% endfor %}
+  </div>
+</div>
+
+<script>
+(function() {
+  var feedView = document.getElementById('feed-posts-view');
+  var paginationView = document.getElementById('feed-pagination');
+  var allView = document.getElementById('all-posts-view');
+  var feedBtn = document.getElementById('view-feed-btn');
+  var allBtn = document.getElementById('view-all-btn');
+
+  if (!feedView || !allView || !feedBtn || !allBtn) return;
+
+  function setView(mode, save) {
+    if (mode === 'all') {
+      feedView.style.display = 'none';
+      if (paginationView) paginationView.style.display = 'none';
+      allView.style.display = 'block';
+      feedBtn.classList.remove('active');
+      feedBtn.setAttribute('aria-pressed', 'false');
+      allBtn.classList.add('active');
+      allBtn.setAttribute('aria-pressed', 'true');
+    } else {
+      feedView.style.display = '';
+      if (paginationView) paginationView.style.display = '';
+      allView.style.display = 'none';
+      allBtn.classList.remove('active');
+      allBtn.setAttribute('aria-pressed', 'false');
+      feedBtn.classList.add('active');
+      feedBtn.setAttribute('aria-pressed', 'true');
+    }
+    if (save) {
+      try { localStorage.setItem('blog_view_mode', mode); } catch (e) {}
+    }
+  }
+
+  feedBtn.addEventListener('click', function() {
+    setView('feed', true);
+  });
+
+  allBtn.addEventListener('click', function() {
+    setView('all', true);
+  });
+
+  // Check saved preference or URL hash
+  try {
+    var hash = window.location.hash;
+    var saved = localStorage.getItem('blog_view_mode');
+    if (hash === '#all' || (!hash && saved === 'all')) {
+      setView('all', false);
+    }
+  } catch (e) {}
+})();
+</script>
 {% endblock content %}
