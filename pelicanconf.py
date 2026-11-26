@@ -61,6 +61,7 @@ PAGINATED_TEMPLATES = {'index': None}
 STATIC_PATHS = ['images', 'public', 'extra']
 EXTRA_PATH_METADATA = {
     'extra/favicon.ico': {'path': 'favicon.ico'},
+    'extra/.nojekyll': {'path': '.nojekyll'},
 }
 
 # Plugins
