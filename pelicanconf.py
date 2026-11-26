@@ -32,7 +32,7 @@ AUTHOR_SAVE_AS = ''
 AUTHORS_SAVE_AS = ''
 
 # Pagination
-DEFAULT_PAGINATION = 5
+DEFAULT_PAGINATION = 3
 PAGINATION_PATTERNS = (
     (1, '{base_name}/', '{base_name}/index.html'),
     (2, '{base_name}/page{number}/', '{base_name}/page{number}/index.html'),

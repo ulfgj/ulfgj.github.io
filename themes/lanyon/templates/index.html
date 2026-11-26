@@ -21,13 +21,27 @@
 
 <div class="pagination">
   {% if articles_page.has_next() %}
-    <a class="pagination-item older" href="{{ SITEURL }}/{{ articles_paginator.page(articles_page.next_page_number()).url }}">Older</a>
+    {% set next_page_obj = articles_paginator.page(articles_page.next_page_number()) %}
+    {% set next_years = [] %}
+    {% for a in next_page_obj.object_list %}
+      {% if a.date.year not in next_years %}{% set _ = next_years.append(a.date.year) %}{% endif %}
+    {% endfor %}
+    {% set next_range = (next_years|min ~ '–' ~ next_years|max) if next_years|min != next_years|max else next_years|min %}
+    <a class="pagination-item older" href="{{ SITEURL }}/{{ next_page_obj.url }}">Older ({{ next_range }})</a>
   {% else %}
     <span class="pagination-item older">Older</span>
   {% endif %}
+  {% if articles_page.number > 1 %}
+    <a class="pagination-item latest" href="{{ SITEURL }}/">Back to latest posts</a>
+  {% endif %}
   {% if articles_page.has_previous() %}
-    {% set prev_url = articles_paginator.page(articles_page.previous_page_number()).url %}
-    <a class="pagination-item newer" href="{{ SITEURL }}/{% if prev_url %}{{ prev_url }}{% endif %}">Newer</a>
+    {% set prev_page_obj = articles_paginator.page(articles_page.previous_page_number()) %}
+    {% set prev_years = [] %}
+    {% for a in prev_page_obj.object_list %}
+      {% if a.date.year not in prev_years %}{% set _ = prev_years.append(a.date.year) %}{% endif %}
+    {% endfor %}
+    {% set prev_range = (prev_years|min ~ '–' ~ prev_years|max) if prev_years|min != prev_years|max else prev_years|min %}
+    <a class="pagination-item newer" href="{{ SITEURL }}/{% if prev_page_obj.url %}{{ prev_page_obj.url }}{% endif %}">Newer ({{ prev_range }})</a>
   {% else %}
     <span class="pagination-item newer">Newer</span>
   {% endif %}
