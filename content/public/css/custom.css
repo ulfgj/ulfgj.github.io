@@ -545,45 +545,72 @@ figure.post-figure figcaption {
 
 /* --- Creator Hub & Music Projects Styling --- */
 
-/* Hero Section */
+/* Hero Section (Idea 1: Widened, Borderless, Photo Aligned to Body Text) */
 .hero-section {
-  padding: 1.5rem 0 2.5rem;
-  border-bottom: 1px solid #eee;
+  padding: 1rem 0 2rem;
   margin-bottom: 2.5rem;
+  border-bottom: 1px solid #eee;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+@media (min-width: 48em) {
+  .hero-section {
+    margin-left: -2.5rem;
+    margin-right: -2.5rem;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+}
+
+.hero-header {
+  margin-bottom: 1rem;
 }
 
 .hero-title {
   font-family: "Playfair Display", Georgia, serif;
-  font-size: 2.5rem;
+  font-size: 2.1rem;
   font-style: italic;
   font-weight: 700;
   color: #313131;
   line-height: 1.15;
   margin-top: 0;
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.35rem;
 }
 
 .hero-tagline {
   font-family: "PT Sans", Helvetica, Arial, sans-serif;
-  font-size: 1.05rem;
+  font-size: 0.88rem;
   font-weight: bold;
   color: #E3A232;
   text-transform: uppercase;
-  letter-spacing: 1px;
-  margin-bottom: 1.25rem;
+  letter-spacing: 0.75px;
+  margin: 0;
+}
+
+.hero-body {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.hero-text {
+  flex: 1;
+  min-width: 0;
 }
 
 .hero-intro {
   font-family: "Libre Baskerville", "PT Serif", Georgia, serif;
-  font-size: 1.1rem;
-  line-height: 1.75;
-  color: #515151;
-  margin-bottom: 1.75rem;
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: #4a4a4a;
+  margin-top: 0;
+  margin-bottom: 1.25rem;
 }
 
 .hero-links {
   display: flex;
-  flex-wrap: wrap;
   gap: 12px;
 }
 
@@ -623,6 +650,26 @@ figure.post-figure figcaption {
   text-decoration: none;
 }
 
+.hero-media {
+  flex-shrink: 0;
+  width: 220px;
+}
+
+@media (min-width: 56em) {
+  .hero-media {
+    width: 260px;
+  }
+}
+
+.hero-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  border: none;
+  box-shadow: none;
+  image-rendering: -webkit-optimize-contrast;
+}
 /* Home Sections */
 .home-section {
   margin-bottom: 3rem;
