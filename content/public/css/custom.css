@@ -777,3 +777,52 @@ figure.post-figure figcaption {
   padding-bottom: 0.35rem;
   border-bottom: 1px solid #f0f0f0;
 }
+
+/* Band Cards Styling (Tactile, clean, modern) */
+.band-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin-bottom: 1.5rem;
+}
+
+.band-card {
+  background: #ffffff;
+  border: 1px solid #e5e5e5;
+  border-left: 4px solid #E3A232;
+  border-radius: 4px;
+  padding: 1rem 1.25rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.band-card:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+  border-color: #d0d0d0;
+  border-left-color: #d69424;
+}
+
+.band-card.past {
+  border-left-color: #999999;
+  background: #fafafa;
+}
+
+.band-card.past:hover {
+  border-left-color: #666666;
+}
+
+.band-card-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.band-name {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #222222;
+  margin: 0;
+  line-height: 1.3;
+}
