@@ -62,4 +62,4 @@ The site is automatically built and deployed to GitHub Pages via GitHub Actions 
 
 ## TODOs
 - [ ] add some read info in the about section...
-
+- [ ] fix rrs feed? in 2026... anyone?
