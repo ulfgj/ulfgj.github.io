@@ -546,9 +546,13 @@ figure.post-figure figcaption {
 /* --- Creator Hub & Music Projects Styling --- */
 
 /* Hero Section (Clean text container; background moved to viewport-level .home-page-bg) */
+.container.content {
+  position: relative;
+}
+
 .home-page-bg {
   position: absolute;
-  top: calc(2rem - 40px);
+  top: -0.5rem;
   left: 50%;
   margin-left: 2rem;
   width: 480px;
