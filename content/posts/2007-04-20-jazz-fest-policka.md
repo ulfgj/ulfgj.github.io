@@ -7,4 +7,4 @@ Tags: diary, archive, 2007
 facing west is gigging at the jazz festival in policka tonight.
 's gonna be fun!
 
->> [policka jazz festival](http://www.policka.cz/jazz/Fest/festival.htm)
+> [policka jazz festival](http://www.policka.cz/jazz/Fest/festival.htm)

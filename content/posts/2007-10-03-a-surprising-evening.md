@@ -9,4 +9,4 @@ cool. got nothing better to do, since i'm fed up with this web making stuff, so 
 
 12 people on stage and i knew half of the band. i had no idea that anyone could play that phat and tight funk here in this country. check 'em out. it's a killer.
 
->> [T.O.P Dream Company](http://www.topdream.org/)
+> [T.O.P Dream Company](http://www.topdream.org/)

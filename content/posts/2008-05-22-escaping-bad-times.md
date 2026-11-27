@@ -21,4 +21,4 @@ it's full of truth.
 
 he's a funny fucker. have a swig of it.
 
->> [doug stanhope's show](http://www.dougstanhope.com/html/video.html)
+> [doug stanhope's show](http://www.dougstanhope.com/html/video.html)

@@ -10,4 +10,4 @@ fw3@MěstskéDivadlo_Turnov
 
 wow! this place is gorgeous! now i understand why people call it "the small national theatre". perfect acoustics. too bad i can't find any good pictures from the web (somebody! give me a hand here!). for the second time on the tour we got a visit from JUDr. Milena (this time with her daughter katka) and we all had some food together after the concert.
 
->> [turnov](www.kcturnov.html)
+> [turnov](www.kcturnov.html)

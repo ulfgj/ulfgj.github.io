@@ -13,4 +13,4 @@ the whole clip will be avaliable when i have more space at my webhotel.
 
 [![facing west trio @ czech tv.]({static}/images/albums/fw3_kulturacz_tn.gif)]({static}/images/albums/fw3_kulturacz.jpg)
 
-the bands homepage >> [www.jarnemec.com/fw3](http://www.jarnemec.com/fw3)
+the bands homepage > [www.jarnemec.com/fw3](http://www.jarnemec.com/fw3)

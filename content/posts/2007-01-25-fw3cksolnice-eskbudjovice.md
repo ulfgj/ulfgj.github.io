@@ -8,4 +8,4 @@ the place had a really cool exhibition of paintings which i had to take took som
 
 my bass multi-effect (Zoom 3000B - don't buy it!) started to seriously fuck up and for the rest of the tour i was nervous if it would freak out completely. that didn't help too much in my quest for ultimate inner peace, and i had quite a problem to concentrate on the music while thinking "damn... don't play too hard on the bass drum... my effect can't take a single vibration...", so i had to have it on a chair and punch the buttons with my hand. that did help a little bit.
 
->> [c.k Solnice](http://www.bazilika.cz/)
+> [c.k Solnice](http://www.bazilika.cz/)

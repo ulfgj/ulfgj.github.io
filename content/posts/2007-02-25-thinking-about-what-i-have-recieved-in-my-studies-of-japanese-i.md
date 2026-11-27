@@ -18,8 +18,8 @@ adding about 10-20 signs a day to my knowledge, it's not gonna take long 'til i 
 
 say what? read more here...
 
->> [about japanese language.](http://en.wikipedia.org/wiki/Japanese_language)
+> [about japanese language.](http://en.wikipedia.org/wiki/Japanese_language)
 
 co to meleš, chlape? viz...
 
->> [japonsky jazyk.](http://cs.wikipedia.org/wiki/JaponskĂ˝_jazyk)
+> [japonsky jazyk.](http://cs.wikipedia.org/wiki/JaponskĂ˝_jazyk)

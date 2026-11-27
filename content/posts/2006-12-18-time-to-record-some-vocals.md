@@ -11,4 +11,4 @@ after lunch we invited matouš, JJ and karel to lay some horns on the tracks. it
 
 in the evening i had a concert with my band Nedaba at Krásné Ztráty - our first concert with the new players. our pages are a bit old and still showing the older members. it's up to me from next year to take care of our web.
 
->> [nedaba](http://nedaba.sweb.cz/)
+> [nedaba](http://nedaba.sweb.cz/)

@@ -16,4 +16,4 @@ hmm. i'm not feeling to well. feel dizzy and tired, but things worked out someho
 
 [![fw3_2007_kromeriz03.jpg]({static}/images/albums/fw3_2007_kromeriz03_tn.jpg)]({static}/images/albums/fw3_2007_kromeriz03.jpg)
 
->> [dum kultury kromeriz](http://www.dk-kromeriz.cz/)
+> [dum kultury kromeriz](http://www.dk-kromeriz.cz/)

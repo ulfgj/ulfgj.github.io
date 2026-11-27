@@ -14,7 +14,7 @@ in the evening we went to the concert at club 007 to see the swedish band Victim
 
 i hanged out with the guys playing Yatzy, talking about sweden.
 
->>   [www.victimsinblood.com](http://www.victimsinblood.com/)
+> [www.victimsinblood.com](http://www.victimsinblood.com/)
 
 [![ostrava hlavni nadrazni.]({static}/images/albums/ostravahn001_tn.jpg)]({static}/images/albums/ostravahn001.jpg)
 

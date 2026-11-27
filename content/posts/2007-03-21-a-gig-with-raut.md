@@ -20,4 +20,4 @@ pictures_from_a_concert
 
 by the way... there's some cool pictures taken from our concert with Fabrik at Akord Jazz Club two weeks ago. have a look!
 
->> [fabrik @ Akord 8th march](http://www.akord-jazz.com/fabrik1.htm)
+> [fabrik @ Akord 8th march](http://www.akord-jazz.com/fabrik1.htm)

@@ -10,4 +10,4 @@ after i went to parnik to see my drummer tomas play with the band Gamblers.
 
 tomorrow i'm going to prague to see avishai cohen!
 
->> [www.avishaimusic.com](http://www.avishaimusic.com/)
+> [www.avishaimusic.com](http://www.avishaimusic.com/)

@@ -7,7 +7,7 @@ Tags: diary, archive, 2007
 the tour in czech republic started in a fashionable way in jazz club tibet, olomouc, full of people and big smiles as always. the gig went approx. 300% over my expectations since yesterdays "free fall of self-confidence". it was quite a shock. a good one. somebody offered us sponsoring for the CD we will record at the end of the tour. great.
 here we go! on the road!
 
->> [Jazz Club Tibet](http://jazzclub.olomouc.com/)
+> [Jazz Club Tibet](http://jazzclub.olomouc.com/)
 
 diz be ze plan, aight?:
 

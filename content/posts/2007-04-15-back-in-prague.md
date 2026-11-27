@@ -13,4 +13,4 @@ got invited for a walk in the palace gardens in under the prague castle. hella-l
 
 time for tea!
 
->> [palace gardens, prague](http://www.palacovezahrady.cz/)
+> [palace gardens, prague](http://www.palacovezahrady.cz/)

@@ -10,4 +10,4 @@ we decided to stay over night in the studio. it has 2 floors, 5 rooms and quite 
 
 by the way: roman has his own pages. have a look.
 
->> [roman lomtadze](http://www.romanlomtadze.com/)
+> [roman lomtadze](http://www.romanlomtadze.com/)

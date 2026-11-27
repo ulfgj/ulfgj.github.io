@@ -6,7 +6,7 @@ Tags: diary, archive, 2007
 
 ondrej from buhvi invited me to record some tracks that he will use in his play at his daddy's theatre divadlo radka brzobohateho, having premiere 11-12th of april.
 
->> [divadlo radka brzobohateho](http://www.divadlorb.cz/)
+> [divadlo radka brzobohateho](http://www.divadlorb.cz/)
 
 got_a_notebook!
 

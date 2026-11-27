@@ -203,6 +203,11 @@ def parse_post(html_path: str, seen_slugs: Optional[set] = None) -> Optional[Tup
     # Normalize double linebreaks
     body_text = re.sub(r'\n{3,}', '\n\n', body_text).strip()
 
+    # Replace multiple leading blockquotes (e.g. >> or >>>) with a single >
+    body_text = re.sub(r'(?m)^>{2,}\s*', '> ', body_text)
+    # Also handle inline ">> [link]" occurrences
+    body_text = re.sub(r'>>\s*(\[.*?\]\(.*?\))', r'> \1', body_text)
+
     year = post_date.split('-')[0]
     out_filename = f'{post_date}-{slug}.md'
 

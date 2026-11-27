@@ -13,4 +13,4 @@ tri sestry, magda brozkova & band, ivan hlas, etc.
 
 very welcome!
 
->> [palac lucerna](http://www.lucpra.com/)
+> [palac lucerna](http://www.lucpra.com/)

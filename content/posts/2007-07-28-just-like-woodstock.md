@@ -10,4 +10,4 @@ a_new_gadget
 
 when on the trip back home i decided to buy a new mp3player, since my iPod died over a year ago. just can't stand being without music on the road. tomorrow we'll see if the one i've chosen will be the right.. oh... i just love those gadgety gadgets. weeee.
 
->> [festival Benatska Noc](http://www.benatskanoc.cz/)
+> [festival Benatska Noc](http://www.benatskanoc.cz/)

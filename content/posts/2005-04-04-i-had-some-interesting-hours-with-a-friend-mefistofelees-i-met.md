@@ -18,7 +18,7 @@ i think i took around 170 pictures and videoclips of the concert. wohaaa.
 
 keep up the good work, guys. you are great!
 
->>   [www.buhvi.cz](http://www.buhvi.cz/)
+> [www.buhvi.cz](http://www.buhvi.cz/)
 
 [![buhvi in action.]({static}/images/albums/buhvi001_tn.jpg)]({static}/images/albums/buhvi001.jpg)
 

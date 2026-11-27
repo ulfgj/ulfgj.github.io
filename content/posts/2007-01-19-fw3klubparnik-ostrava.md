@@ -8,4 +8,4 @@ back in ostrava for a gig at parnik. a lot of people came, which we didn't expec
 
 some hours after the concert and after some serious partying, i took a bus back to prague for 2 days of relaxing. (oh. sorry. i mean rehearsing, recording and mixing a CD... NO relaxing.)
 
->> [klub Parnik](http://www.klub-parnik.cz/)
+> [klub Parnik](http://www.klub-parnik.cz/)
