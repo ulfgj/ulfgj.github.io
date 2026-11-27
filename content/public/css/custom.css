@@ -862,6 +862,10 @@ figure.post-figure figcaption {
 }
 
 /* Vintage 2004-2008 Album Thumbnails */
+.post p:has(img[src*="/images/albums/"][src*="_tn."]) {
+  margin-top: 2rem;
+}
+
 .post a img[src*="/images/albums/"][src*="_tn."] {
   width: 56px;
   height: 56px;
