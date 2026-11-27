@@ -16,9 +16,7 @@ christmas day.
 
 too much videogaming will kill you.
 
-[![hand in sun]({static}/images/albums/ch003_tn.jpg)]({static}/images/albums/ch003.jpg)
-
-[![calendar]({static}/images/albums/ch004_tn.gif)]({static}/images/albums/ch004.gif)
+[![hand in sun]({static}/images/albums/ch003_tn.jpg)]({static}/images/albums/ch003.jpg) [![calendar]({static}/images/albums/ch004_tn.gif)]({static}/images/albums/ch004.gif)
 
 link_of_the_day:
 

@@ -14,6 +14,4 @@ god is in the tv.
 
 samurai jack.
 
-[![evil swiss mountain?]({static}/images/albums/ch010_tn.jpg)]({static}/images/albums/ch010.jpg)
-
-[![jackie-san the man]({static}/images/albums/samurai_jack01_tn.jpg)]({static}/images/albums/samurai_jack01.jpg)
+[![evil swiss mountain?]({static}/images/albums/ch010_tn.jpg)]({static}/images/albums/ch010.jpg) [![jackie-san the man]({static}/images/albums/samurai_jack01_tn.jpg)]({static}/images/albums/samurai_jack01.jpg)

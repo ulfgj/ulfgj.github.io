@@ -203,6 +203,13 @@ def parse_post(html_path: str, seen_slugs: Optional[set] = None) -> Optional[Tup
     # Normalize double linebreaks
     body_text = re.sub(r'\n{3,}', '\n\n', body_text).strip()
 
+    # Allow consecutive image thumbnails to sit inline side-by-side
+    img_pattern = r'((?:\[!\[.*?\]\(.*?\)\]\(.*?\)|!\[.*?\]\(.*?\)))\n\n+(?=(?:\[!\[.*?\]\(.*?\)\]\(.*?\)|!\[.*?\]\(.*?\)))'
+    while True:
+        body_text, n_repl = re.subn(img_pattern, r'\1 ', body_text)
+        if n_repl == 0:
+            break
+
     # Replace multiple leading blockquotes (e.g. >> or >>>) with a single >
     body_text = re.sub(r'(?m)^>{2,}\s*', '> ', body_text)
     # Also handle inline ">> [link]" occurrences

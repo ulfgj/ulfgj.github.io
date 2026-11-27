@@ -16,10 +16,4 @@ i hanged out with the guys playing Yatzy, talking about sweden.
 
 > [www.victimsinblood.com](http://www.victimsinblood.com/)
 
-[![ostrava hlavni nadrazni.]({static}/images/albums/ostravahn001_tn.jpg)]({static}/images/albums/ostravahn001.jpg)
-
-[![ostrava hlavni nadrazi again.]({static}/images/albums/ostravahn002_tn.jpg)]({static}/images/albums/ostravahn002.jpg)
-
-[![somewhere in prague.]({static}/images/albums/prague001_tn.jpg)]({static}/images/albums/prague001.jpg)
-
-[![victims.]({static}/images/albums/victims001_tn.jpg)]({static}/images/albums/victims001.jpg)
+[![ostrava hlavni nadrazni.]({static}/images/albums/ostravahn001_tn.jpg)]({static}/images/albums/ostravahn001.jpg) [![ostrava hlavni nadrazi again.]({static}/images/albums/ostravahn002_tn.jpg)]({static}/images/albums/ostravahn002.jpg) [![somewhere in prague.]({static}/images/albums/prague001_tn.jpg)]({static}/images/albums/prague001.jpg) [![victims.]({static}/images/albums/victims001_tn.jpg)]({static}/images/albums/victims001.jpg)

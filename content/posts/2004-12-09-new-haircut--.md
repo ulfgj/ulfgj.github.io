@@ -6,11 +6,7 @@ Tags: diary, archive, 2004
 
 new haircut...
 
-[![haircut01.jpg]({static}/images/albums/haircut01_tn.jpg)]({static}/images/albums/haircut01.jpg)
-
-[![haircut02.jpg]({static}/images/albums/haircut02_tn.jpg)]({static}/images/albums/haircut02.jpg)
-
-[![haircut-ani.gif]({static}/images/albums/haircut03_tn.jpg)]({static}/images/albums/haircut-ani.gif)
+[![haircut01.jpg]({static}/images/albums/haircut01_tn.jpg)]({static}/images/albums/haircut01.jpg) [![haircut02.jpg]({static}/images/albums/haircut02_tn.jpg)]({static}/images/albums/haircut02.jpg) [![haircut-ani.gif]({static}/images/albums/haircut03_tn.jpg)]({static}/images/albums/haircut-ani.gif)
 
 this is my old choir in sweden. take a look at their page.
 

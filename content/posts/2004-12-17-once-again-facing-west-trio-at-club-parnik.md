@@ -11,13 +11,7 @@ as guests on the concert you could hear: katka kleckova, vlastik smida and preme
 
 television was visiting us and the interview/concert-samples will be in czech tv the 27th of december. i'll put the clip on the website after christmas.
 
-[![tomas in tv]({static}/images/albums/parnik20041217_tomas_tv_tn.gif)]({static}/images/albums/parnik20041217_tomas_tv.jpg)
-
-[![katka kleckova]({static}/images/albums/parnik20041217_katka_tn.gif)]({static}/images/albums/parnik20041217_katka.jpg)
-
-[![vlastik smida]({static}/images/albums/parnik20041217_vlastik_tn.gif)]({static}/images/albums/parnik20041217_vlastik.jpg)
-
-[![premek mixa]({static}/images/albums/parnik20041217_premek_tn.gif)]({static}/images/albums/parnik20041217_premek.jpg)
+[![tomas in tv]({static}/images/albums/parnik20041217_tomas_tv_tn.gif)]({static}/images/albums/parnik20041217_tomas_tv.jpg) [![katka kleckova]({static}/images/albums/parnik20041217_katka_tn.gif)]({static}/images/albums/parnik20041217_katka.jpg) [![vlastik smida]({static}/images/albums/parnik20041217_vlastik_tn.gif)]({static}/images/albums/parnik20041217_vlastik.jpg) [![premek mixa]({static}/images/albums/parnik20041217_premek_tn.gif)]({static}/images/albums/parnik20041217_premek.jpg)
 
 i bought myself a stand for the camera. useful when i'm going to switzerland during christmas with my girlfriend to relax and take photograph the alps.
 

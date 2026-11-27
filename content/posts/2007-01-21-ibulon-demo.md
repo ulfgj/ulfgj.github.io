@@ -17,14 +17,4 @@ ondra vomacka - drums & percussion
 
 maruska - voices
 
-[![ibulon_maruska_irena.jpg]({static}/images/albums/ibulon_maruska_irena_tn.jpg)]({static}/images/albums/ibulon_maruska_irena.jpg)
-
-[![ibulon_ibysek.jpg]({static}/images/albums/ibulon_ibysek_tn.jpg)]({static}/images/albums/ibulon_ibysek.jpg)
-
-[![ibulon_ulf_bass.jpg]({static}/images/albums/ibulon_ulf_bass_tn.jpg)]({static}/images/albums/ibulon_ulf_bass.jpg)
-
-[![ibulon_maruska.jpg]({static}/images/albums/ibulon_maruska_tn.jpg)]({static}/images/albums/ibulon_maruska.jpg)
-
-[![ibulon_ondra_a_zvukar.jpg]({static}/images/albums/ibulon_ondra_a_zvukar_tn.jpg)]({static}/images/albums/ibulon_ondra_a_zvukar.jpg)
-
-[![ibulon_ulf_happy.jpg]({static}/images/albums/ibulon_ulf_happy_tn.jpg)]({static}/images/albums/ibulon_ulf_happy.jpg)
+[![ibulon_maruska_irena.jpg]({static}/images/albums/ibulon_maruska_irena_tn.jpg)]({static}/images/albums/ibulon_maruska_irena.jpg) [![ibulon_ibysek.jpg]({static}/images/albums/ibulon_ibysek_tn.jpg)]({static}/images/albums/ibulon_ibysek.jpg) [![ibulon_ulf_bass.jpg]({static}/images/albums/ibulon_ulf_bass_tn.jpg)]({static}/images/albums/ibulon_ulf_bass.jpg) [![ibulon_maruska.jpg]({static}/images/albums/ibulon_maruska_tn.jpg)]({static}/images/albums/ibulon_maruska.jpg) [![ibulon_ondra_a_zvukar.jpg]({static}/images/albums/ibulon_ondra_a_zvukar_tn.jpg)]({static}/images/albums/ibulon_ondra_a_zvukar.jpg) [![ibulon_ulf_happy.jpg]({static}/images/albums/ibulon_ulf_happy_tn.jpg)]({static}/images/albums/ibulon_ulf_happy.jpg)

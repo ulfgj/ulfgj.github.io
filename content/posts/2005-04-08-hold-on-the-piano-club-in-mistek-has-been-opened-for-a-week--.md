@@ -13,6 +13,4 @@ do you see the devil in their drunk eyes?
 
 boy we had fun.
 
-[![marcela at the balcony.]({static}/images/albums/zapeci001_tn.jpg)]({static}/images/albums/zapeci001.jpg)
-
-[![smashed!]({static}/images/albums/zapeci002_tn.jpg)]({static}/images/albums/zapeci002.jpg)
+[![marcela at the balcony.]({static}/images/albums/zapeci001_tn.jpg)]({static}/images/albums/zapeci001.jpg) [![smashed!]({static}/images/albums/zapeci002_tn.jpg)]({static}/images/albums/zapeci002.jpg)

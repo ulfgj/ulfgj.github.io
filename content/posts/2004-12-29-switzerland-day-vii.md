@@ -20,11 +20,7 @@ so we took a walk in town...
 
 too late for the sun though.
 
-[![street in chur.]({static}/images/albums/ch016_tn.jpg)]({static}/images/albums/ch016.jpg)
-
-[![mountain outside chur.]({static}/images/albums/ch017_tn.jpg)]({static}/images/albums/ch017.jpg)
-
-[![calendar on building.]({static}/images/albums/ch018_tn.jpg)]({static}/images/albums/ch018.jpg)
+[![street in chur.]({static}/images/albums/ch016_tn.jpg)]({static}/images/albums/ch016.jpg) [![mountain outside chur.]({static}/images/albums/ch017_tn.jpg)]({static}/images/albums/ch017.jpg) [![calendar on building.]({static}/images/albums/ch018_tn.jpg)]({static}/images/albums/ch018.jpg)
 
 [00:20]
 

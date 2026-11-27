@@ -14,14 +14,4 @@ it's gonna be crazy fast swing and modern harmonies as swell as very very slow b
 
 our friend inka i here for a visit, all the way from spain. she's cool. were having a good time.
 
-[![euro jazz trio.]({static}/images/albums/eurojazztrio001_tn.jpg)]({static}/images/albums/eurojazztrio001.jpg)
-
-[![inka and gabi.]({static}/images/albums/inka_gabi_tn.jpg)]({static}/images/albums/inka_gabi.jpg)
-
-[![ulf and inka.]({static}/images/albums/inka_ulf_tn.jpg)]({static}/images/albums/inka_ulf.jpg)
-
-[![gabi. beautiful. pop.]({static}/images/albums/pop001_tn.jpg)]({static}/images/albums/pop001.jpg)
-
-[![ya such a dirty dirty rockstar...]({static}/images/albums/pop002_tn.jpg)]({static}/images/albums/pop002.jpg)
-
-[![theThinker_theDrinker_theDead]({static}/images/albums/think_drink_dead_tn.jpg)]({static}/images/albums/think_drink_dead.jpg)
+[![euro jazz trio.]({static}/images/albums/eurojazztrio001_tn.jpg)]({static}/images/albums/eurojazztrio001.jpg) [![inka and gabi.]({static}/images/albums/inka_gabi_tn.jpg)]({static}/images/albums/inka_gabi.jpg) [![ulf and inka.]({static}/images/albums/inka_ulf_tn.jpg)]({static}/images/albums/inka_ulf.jpg) [![gabi. beautiful. pop.]({static}/images/albums/pop001_tn.jpg)]({static}/images/albums/pop001.jpg) [![ya such a dirty dirty rockstar...]({static}/images/albums/pop002_tn.jpg)]({static}/images/albums/pop002.jpg) [![theThinker_theDrinker_theDead]({static}/images/albums/think_drink_dead_tn.jpg)]({static}/images/albums/think_drink_dead.jpg)

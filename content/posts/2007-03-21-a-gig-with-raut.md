@@ -12,9 +12,7 @@ a_booklet_made
 
 when i came home somewhat after midnight, i made a booklet for the nedaba demo we recorded in january. it's the usual time when i start to work on things here at the computer. (...say what?!... you sit here AAALL the time! *slap* ... n' youz ain't workin' any, boy! mama knows!)
 
-[![nedaba_demo07_front_sample.jpg]({static}/images/albums/nedaba_demo07_front_sample_tn.gif)]({static}/images/albums/nedaba_demo07_front_sample.jpg)
-
-[![nedaba_demo07_back_sample.gif]({static}/images/albums/nedaba_demo07_back_sample_tn.gif)]({static}/images/albums/nedaba_demo07_back_sample.gif)
+[![nedaba_demo07_front_sample.jpg]({static}/images/albums/nedaba_demo07_front_sample_tn.gif)]({static}/images/albums/nedaba_demo07_front_sample.jpg) [![nedaba_demo07_back_sample.gif]({static}/images/albums/nedaba_demo07_back_sample_tn.gif)]({static}/images/albums/nedaba_demo07_back_sample.gif)
 
 pictures_from_a_concert
 

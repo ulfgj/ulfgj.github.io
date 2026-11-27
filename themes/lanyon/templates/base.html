@@ -114,6 +114,49 @@
           checkbox.checked = false;
       }, false);
     })(document);
+
+    // Lightbox for post images
+    (function() {
+      var modal = document.createElement('div');
+      modal.className = 'image-lightbox-modal';
+      modal.innerHTML = '<div class="image-lightbox-backdrop"></div><div class="image-lightbox-content"><img src="" alt="" class="image-lightbox-img"><button type="button" class="image-lightbox-close" aria-label="Close">&times;</button></div>';
+      document.body.appendChild(modal);
+
+      var modalImg = modal.querySelector('.image-lightbox-img');
+      var closeBtn = modal.querySelector('.image-lightbox-close');
+      var backdrop = modal.querySelector('.image-lightbox-backdrop');
+
+      function closeModal() {
+        modal.classList.remove('active');
+        modalImg.src = '';
+      }
+
+      function openModal(src, alt) {
+        modalImg.src = src;
+        modalImg.alt = alt || '';
+        modal.classList.add('active');
+      }
+
+      document.addEventListener('click', function(e) {
+        var link = e.target.closest('.post a');
+        if (link && link.querySelector('img')) {
+          var href = link.getAttribute('href');
+          if (href && href.match(/\.(jpg|jpeg|png|gif|webp)$/i)) {
+            e.preventDefault();
+            var img = link.querySelector('img');
+            openModal(href, img ? img.getAttribute('alt') : '');
+          }
+        }
+      });
+
+      closeBtn.addEventListener('click', closeModal);
+      backdrop.addEventListener('click', closeModal);
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && modal.classList.contains('active')) {
+          closeModal();
+        }
+      });
+    })();
   </script>
 </body>
 </html>

@@ -16,6 +16,4 @@ got it on video.
 
 one day you will see it.
 
-[![euroJazzTrio @ club piano.]({static}/images/albums/eurojazztrio002_tn.jpg)]({static}/images/albums/eurojazztrio002.jpg)
-
-[![euroJazzTrio @ club piano.]({static}/images/albums/eurojazztrio003_tn.jpg)]({static}/images/albums/eurojazztrio003.jpg)
+[![euroJazzTrio @ club piano.]({static}/images/albums/eurojazztrio002_tn.jpg)]({static}/images/albums/eurojazztrio002.jpg) [![euroJazzTrio @ club piano.]({static}/images/albums/eurojazztrio003_tn.jpg)]({static}/images/albums/eurojazztrio003.jpg)

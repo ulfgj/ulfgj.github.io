@@ -9,9 +9,7 @@ this night i played with some very respected old musicians at the luxury hotel i
 look at my retro outfit.
 robert wells or what...?!
 
-[![smoking01.jpg]({static}/images/albums/smoking01_tn.jpg)]({static}/images/albums/smoking01.jpg)
-
-[![smoking02.jpg]({static}/images/albums/smoking02_tn.jpg)]({static}/images/albums/smoking02.jpg)
+[![smoking01.jpg]({static}/images/albums/smoking01_tn.jpg)]({static}/images/albums/smoking01.jpg) [![smoking02.jpg]({static}/images/albums/smoking02_tn.jpg)]({static}/images/albums/smoking02.jpg)
 
 link_of_the_day:
 

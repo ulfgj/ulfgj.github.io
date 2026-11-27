@@ -12,6 +12,4 @@ can you fix it up, baby? thnx hun'.
 
 have a look:
 
-[![ulf_bass_teaching.gif]({static}/images/albums/ulf_bass_teaching_tn.gif)]({static}/images/albums/ulf_bass_teaching.gif)
-
-[![ulf_swedish_teaching.gif]({static}/images/albums/ulf_swedish_teaching_tn.gif)]({static}/images/albums/ulf_swedish_teaching.gif)
+[![ulf_bass_teaching.gif]({static}/images/albums/ulf_bass_teaching_tn.gif)]({static}/images/albums/ulf_bass_teaching.gif) [![ulf_swedish_teaching.gif]({static}/images/albums/ulf_swedish_teaching_tn.gif)]({static}/images/albums/ulf_swedish_teaching.gif)

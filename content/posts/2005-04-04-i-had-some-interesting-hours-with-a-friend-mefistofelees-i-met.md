@@ -20,10 +20,4 @@ keep up the good work, guys. you are great!
 
 > [www.buhvi.cz](http://www.buhvi.cz/)
 
-[![buhvi in action.]({static}/images/albums/buhvi001_tn.jpg)]({static}/images/albums/buhvi001.jpg)
-
-[![buhvi again.]({static}/images/albums/buhvi002_tn.jpg)]({static}/images/albums/buhvi002.jpg)
-
-[![again buhvi.]({static}/images/albums/buhvi003_tn.jpg)]({static}/images/albums/buhvi003.jpg)
-
-[![again again buhvi.]({static}/images/albums/buhvi004_tn.jpg)]({static}/images/albums/buhvi004.jpg)
+[![buhvi in action.]({static}/images/albums/buhvi001_tn.jpg)]({static}/images/albums/buhvi001.jpg) [![buhvi again.]({static}/images/albums/buhvi002_tn.jpg)]({static}/images/albums/buhvi002.jpg) [![again buhvi.]({static}/images/albums/buhvi003_tn.jpg)]({static}/images/albums/buhvi003.jpg) [![again again buhvi.]({static}/images/albums/buhvi004_tn.jpg)]({static}/images/albums/buhvi004.jpg)

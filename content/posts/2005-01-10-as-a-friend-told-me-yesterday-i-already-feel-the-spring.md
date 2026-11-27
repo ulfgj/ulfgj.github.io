@@ -12,6 +12,4 @@ she was very hungry as well. we tried to take a small walk outside and it seems 
 
 we just had to celebrate it a little 'cus the latest days has been quite hard and sad with tears and fright.
 
-[![dita.]({static}/images/albums/dita003_tn.jpg)]({static}/images/albums/dita003.jpg)
-
-[![dita.]({static}/images/albums/dita004_tn.jpg)]({static}/images/albums/dita004.jpg)
+[![dita.]({static}/images/albums/dita003_tn.jpg)]({static}/images/albums/dita003.jpg) [![dita.]({static}/images/albums/dita004_tn.jpg)]({static}/images/albums/dita004.jpg)

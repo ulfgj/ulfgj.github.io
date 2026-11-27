@@ -22,10 +22,4 @@ i have to blow my nose every frikkin' minute.
 
 happy new year.
 
-[![ulf in tv.]({static}/images/albums/ch020_tn.jpg)]({static}/images/albums/ch020.jpg)
-
-[!['bodyguard in the garden' © gabi.]({static}/images/albums/ch021_tn.jpg)]({static}/images/albums/ch021.jpg)
-
-[!['broken glass' © gabi.]({static}/images/albums/ch022_tn.jpg)]({static}/images/albums/ch022.jpg)
-
-[!['green winter' © gabi.]({static}/images/albums/ch023_tn.jpg)]({static}/images/albums/ch023.jpg)
+[![ulf in tv.]({static}/images/albums/ch020_tn.jpg)]({static}/images/albums/ch020.jpg) [!['bodyguard in the garden' © gabi.]({static}/images/albums/ch021_tn.jpg)]({static}/images/albums/ch021.jpg) [!['broken glass' © gabi.]({static}/images/albums/ch022_tn.jpg)]({static}/images/albums/ch022.jpg) [!['green winter' © gabi.]({static}/images/albums/ch023_tn.jpg)]({static}/images/albums/ch023.jpg)
