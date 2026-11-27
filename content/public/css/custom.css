@@ -860,3 +860,21 @@ figure.post-figure figcaption {
   margin: 0;
   line-height: 1.3;
 }
+
+/* Vintage 2004-2008 Album Thumbnails */
+.post a img[src*="/images/albums/"][src*="_tn."] {
+  width: 64px;
+  height: 64px;
+  max-width: none;
+  display: inline-block;
+  margin: 0.25rem 0.5rem 0.5rem 0;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  vertical-align: middle;
+}
+
+.post a:hover img[src*="/images/albums/"][src*="_tn."] {
+  transform: scale(1.05);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
