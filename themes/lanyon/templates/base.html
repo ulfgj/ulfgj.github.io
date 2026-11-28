@@ -115,36 +115,40 @@
       }, false);
     })(document);
 
-    // Lightbox for post images
+    // Lightbox for post & gallery images
     (function() {
       var modal = document.createElement('div');
       modal.className = 'image-lightbox-modal';
-      modal.innerHTML = '<div class="image-lightbox-backdrop"></div><div class="image-lightbox-content"><img src="" alt="" class="image-lightbox-img"><button type="button" class="image-lightbox-close" aria-label="Close">&times;</button></div>';
+      modal.innerHTML = '<div class="image-lightbox-backdrop"></div><div class="image-lightbox-content"><img src="" alt="" class="image-lightbox-img"><div class="image-lightbox-caption"></div><button type="button" class="image-lightbox-close" aria-label="Close">&times;</button></div>';
       document.body.appendChild(modal);
 
       var modalImg = modal.querySelector('.image-lightbox-img');
+      var modalCaption = modal.querySelector('.image-lightbox-caption');
       var closeBtn = modal.querySelector('.image-lightbox-close');
       var backdrop = modal.querySelector('.image-lightbox-backdrop');
 
       function closeModal() {
         modal.classList.remove('active');
         modalImg.src = '';
+        if (modalCaption) modalCaption.textContent = '';
       }
 
-      function openModal(src, alt) {
+      function openModal(src, caption) {
         modalImg.src = src;
-        modalImg.alt = alt || '';
+        modalImg.alt = caption || '';
+        if (modalCaption) modalCaption.textContent = caption || '';
         modal.classList.add('active');
       }
 
       document.addEventListener('click', function(e) {
-        var link = e.target.closest('.post a');
+        var link = e.target.closest('.post a, .page a, .photo-card-link, .photo-grid a, .photo-mosaic a, .photo-tile');
         if (link && link.querySelector('img')) {
           var href = link.getAttribute('href');
           if (href && href.match(/\.(jpg|jpeg|png|gif|webp)$/i)) {
             e.preventDefault();
             var img = link.querySelector('img');
-            openModal(href, img ? img.getAttribute('alt') : '');
+            var caption = link.getAttribute('data-caption') || (img ? (img.getAttribute('data-caption') || img.getAttribute('alt')) : '');
+            openModal(href, caption);
           }
         }
       });
