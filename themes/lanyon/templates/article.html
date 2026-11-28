@@ -9,6 +9,59 @@
   {{ article.content }}
 </div>
 
+<nav class="post-pagination" aria-label="Post navigation">
+  {% if article.prev_article %}
+    <a class="post-pagination-item prev" href="{{ SITEURL }}/{{ article.prev_article.url }}" rel="prev" id="prev-post-link">
+      <span class="pagination-arrow" aria-hidden="true">&larr;</span>
+      <div class="pagination-body">
+        <span class="pagination-label">Prev</span>
+        <span class="pagination-title">{{ article.prev_article.title }}</span>
+        <span class="pagination-date">{{ article.prev_article.date.strftime('%d %b %Y') }}</span>
+      </div>
+    </a>
+  {% else %}
+    <div class="post-pagination-item prev disabled" aria-hidden="true">
+      <span class="pagination-arrow">&larr;</span>
+      <div class="pagination-body">
+        <span class="pagination-label">Prev</span>
+        <span class="pagination-title">(No previous post)</span>
+      </div>
+    </div>
+  {% endif %}
+
+  {% if article.next_article %}
+    <a class="post-pagination-item next" href="{{ SITEURL }}/{{ article.next_article.url }}" rel="next" id="next-post-link">
+      <div class="pagination-body">
+        <span class="pagination-label">Next</span>
+        <span class="pagination-title">{{ article.next_article.title }}</span>
+        <span class="pagination-date">{{ article.next_article.date.strftime('%d %b %Y') }}</span>
+      </div>
+      <span class="pagination-arrow" aria-hidden="true">&rarr;</span>
+    </a>
+  {% else %}
+    <div class="post-pagination-item next disabled" aria-hidden="true">
+      <div class="pagination-body">
+        <span class="pagination-label">Next</span>
+        <span class="pagination-title">(No next post)</span>
+      </div>
+      <span class="pagination-arrow">&rarr;</span>
+    </div>
+  {% endif %}
+</nav>
+
+<script>
+  document.addEventListener('keydown', function(e) {
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+    if (e.key === 'ArrowLeft') {
+      var prevLink = document.getElementById('prev-post-link');
+      if (prevLink) prevLink.click();
+    } else if (e.key === 'ArrowRight') {
+      var nextLink = document.getElementById('next-post-link');
+      if (nextLink) nextLink.click();
+    }
+  });
+</script>
+
 <div class="related">
   <h2>Related Posts</h2>
   <ul class="related-posts">

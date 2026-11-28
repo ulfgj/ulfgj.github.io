@@ -144,7 +144,123 @@ img {
   margin: 25px auto 0;
 }
 
-/* Post Image & Subtext / Caption Container */
+/* Post Navigation (Prev/Next Cards) */
+.post-pagination {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+  margin-top: 2.5rem;
+  margin-bottom: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #eee;
+  font-family: "PT Sans", Helvetica, Arial, sans-serif;
+}
+
+@media (min-width: 32em) {
+  .post-pagination {
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+}
+
+.post-pagination-item {
+  display: flex;
+  align-items: center;
+  padding: 0.85rem 1rem;
+  background-color: #fafafa;
+  border: 1px solid #eee;
+  border-radius: 4px;
+  text-decoration: none;
+  color: #515151;
+  transition: all 0.2s ease;
+}
+
+.post-pagination-item:hover {
+  background-color: #fff;
+  border-color: #E3A232;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  text-decoration: none;
+}
+
+.post-pagination-item.disabled {
+  opacity: 0.35;
+  cursor: default;
+  background-color: #fcfcfc;
+}
+
+.post-pagination-item.disabled:hover {
+  border-color: #eee;
+  box-shadow: none;
+}
+
+.post-pagination-item .pagination-arrow {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #E3A232;
+  line-height: 1;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.post-pagination-item.prev .pagination-arrow {
+  margin-right: 0.75rem;
+}
+
+.post-pagination-item.next {
+  text-align: right;
+  justify-content: flex-end;
+}
+
+.post-pagination-item.next .pagination-arrow {
+  margin-left: 0.75rem;
+}
+
+.post-pagination-item.prev:hover .pagination-arrow {
+  transform: translateX(-3px);
+}
+
+.post-pagination-item.next:hover .pagination-arrow {
+  transform: translateX(3px);
+}
+
+.post-pagination-item .pagination-body {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.post-pagination-item .pagination-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #9a9a9a;
+  margin-bottom: 0.15rem;
+}
+
+.post-pagination-item .pagination-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-style: italic;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #313131;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  line-height: 1.3;
+}
+
+.post-pagination-item:hover .pagination-title {
+  color: #268bd2;
+}
+
+.post-pagination-item .pagination-date {
+  font-size: 0.75rem;
+  color: #999;
+  margin-top: 0.15rem;
+}
+
 figure.post-image,
 figure.post-figure,
 .post figure {
