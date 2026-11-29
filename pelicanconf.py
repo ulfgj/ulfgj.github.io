@@ -22,11 +22,9 @@ PAGE_SAVE_AS = '{slug}.html'
 DRAFT_URL = 'drafts/{slug}.html'
 DRAFT_SAVE_AS = 'drafts/{slug}.html'
 
-# Archives
-ARCHIVES_SAVE_AS = 'archive.html'
-ARCHIVES_URL = 'archive.html'
-
-# Disable unused taxonomies
+# Disable unused taxonomies and archives
+ARCHIVES_SAVE_AS = ''
+ARCHIVES_URL = ''
 CATEGORY_SAVE_AS = ''
 CATEGORIES_SAVE_AS = ''
 TAGS_SAVE_AS = ''
@@ -35,7 +33,7 @@ AUTHOR_SAVE_AS = ''
 AUTHORS_SAVE_AS = ''
 
 # Pagination
-DEFAULT_PAGINATION = 3
+DEFAULT_PAGINATION = 10
 PAGINATION_PATTERNS = (
     (1, '{base_name}/', '{base_name}/index.html'),
     (2, '{base_name}/page{number}/', '{base_name}/page{number}/index.html'),
@@ -57,7 +55,7 @@ CATEGORY_FEED_RSS = None
 THEME = 'themes/lanyon'
 
 # Direct Templates
-DIRECT_TEMPLATES = ['home', 'index', '404', 'archives']
+DIRECT_TEMPLATES = ['home', 'index', '404']
 HOME_SAVE_AS = 'index.html'
 HOME_URL = ''
 INDEX_SAVE_AS = 'blog/index.html'

@@ -88,7 +88,7 @@
 
   if (!feedView || !allView || !feedBtn || !allBtn) return;
 
-  function setView(mode, save) {
+  function setView(mode) {
     if (mode === 'all') {
       feedView.style.display = 'none';
       if (paginationView) paginationView.style.display = 'none';
@@ -106,25 +106,18 @@
       feedBtn.classList.add('active');
       feedBtn.setAttribute('aria-pressed', 'true');
     }
-    if (save) {
-      try { localStorage.setItem('blog_view_mode', mode); } catch (e) {}
-    }
-  }
-
   feedBtn.addEventListener('click', function() {
-    setView('feed', true);
+    setView('feed');
   });
 
   allBtn.addEventListener('click', function() {
-    setView('all', true);
+    setView('all');
   });
 
-  // Check saved preference or URL hash
+  // Only switch to 'all' if explicitly requested via URL hash (#all)
   try {
-    var hash = window.location.hash;
-    var saved = localStorage.getItem('blog_view_mode');
-    if (hash === '#all' || (!hash && saved === 'all')) {
-      setView('all', false);
+    if (window.location.hash === '#all') {
+      setView('all');
     }
   } catch (e) {}
 })();
