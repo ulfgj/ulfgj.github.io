@@ -9,4 +9,4 @@ Tags:
 yup. jan 7th 2023 at 2am. that sounds about right.  
 what was yours?
 
-see full chat:
+see [full chat]({static}/images/posts/turd-ingedients.png).
