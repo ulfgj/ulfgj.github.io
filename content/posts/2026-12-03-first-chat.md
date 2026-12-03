@@ -4,4 +4,9 @@ Slug: first-chat
 Category: blog
 Tags: 
 
-Write your post content here...
+![The first chat ever.]({static}/images/posts/turd-ingedients.png "cus u gotta ask...")
+
+yup. jan 7th 2023 at 2am. that sounds about right.  
+what was yours?
+
+see full chat:
