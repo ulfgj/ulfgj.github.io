@@ -982,15 +982,16 @@ figure.post-figure figcaption {
   line-height: 1.3;
 }
 
-/* Vintage 2004-2008 Album Thumbnails */
-.post p:has(img[src*="/images/albums/"][src*="_tn."]) {
+/* Post & Album Square Thumbnails */
+.post p:has(img[src*="/images/"][src*="_tn."]) {
   margin-top: 2rem;
 }
 
-.post a img[src*="/images/albums/"][src*="_tn."] {
+.post a img[src*="/images/"][src*="_tn."] {
   width: 56px;
   height: 56px;
   max-width: none;
+  object-fit: cover;
   display: inline-block;
   margin-left: 2rem;
   margin-bottom: 0.5rem;
@@ -1001,7 +1002,7 @@ figure.post-figure figcaption {
   cursor: pointer;
 }
 
-.post a:hover img[src*="/images/albums/"][src*="_tn."] {
+.post a:hover img[src*="/images/"][src*="_tn."] {
   transform: scale(1.06);
   box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
 }

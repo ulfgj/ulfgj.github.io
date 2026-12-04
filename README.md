@@ -42,6 +42,15 @@ make newpost TITLE="Your Post Title"
 
 This creates a new dated Markdown file in `content/posts/` with pre-filled metadata.
 
+### Square Thumbnails
+
+Upload only the full-size image (e.g. `content/images/posts/my-photo.png`) and append `{.tn}` in Markdown to auto-generate a `112×112` square `_tn` thumbnail into `output/` at build time, linked to the full image in the lightbox:
+
+```markdown
+![Caption]({static}/images/posts/my-photo.png){.tn}
+![Caption]({static}/images/posts/my-photo.png){.tn .tn-top}
+```
+
 ## Production Build
 
 ```bash

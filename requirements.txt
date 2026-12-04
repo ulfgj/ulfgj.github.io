@@ -3,3 +3,4 @@ markdown>=3.7
 pygments>=2.18.0
 invoke>=2.2.0
 typogrify>=2.0.7
+Pillow>=10.0.0

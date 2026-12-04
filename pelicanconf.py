@@ -71,7 +71,11 @@ EXTRA_PATH_METADATA = {
 
 # Plugins
 PLUGIN_PATHS = ['plugins']
-PLUGINS = ['image_captions', 'external_links', 'neighbors']
+PLUGINS = ['thumbnails', 'image_captions', 'external_links', 'neighbors']
+
+# Generated Thumbnails
+THUMBNAIL_SIZE = (112, 112)
+THUMBNAIL_QUALITY = 85
 
 # Markdown Configuration
 MARKDOWN = {
