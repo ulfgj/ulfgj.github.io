@@ -1052,6 +1052,42 @@ figure.post-figure figcaption {
   border-radius: 6px;
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
   display: block;
+  cursor: zoom-in;
+}
+
+.image-lightbox-modal.zoomed {
+  overflow: auto;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 3rem 1.5rem 2.5rem;
+  box-sizing: border-box;
+  -webkit-overflow-scrolling: touch;
+}
+
+.image-lightbox-modal.zoomed .image-lightbox-backdrop {
+  position: fixed;
+  inset: 0;
+}
+
+.image-lightbox-modal.zoomed .image-lightbox-content {
+  max-width: none;
+  max-height: none;
+  margin: 0 auto;
+}
+
+.image-lightbox-modal.zoomed .image-lightbox-img {
+  max-width: none;
+  max-height: none;
+  width: auto;
+  height: auto;
+  cursor: zoom-out;
+}
+
+.image-lightbox-modal.zoomed .image-lightbox-close {
+  position: fixed;
+  top: 1rem;
+  right: 1.5rem;
+  z-index: 2;
 }
 
 .image-lightbox-close {

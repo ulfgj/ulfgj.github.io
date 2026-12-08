@@ -127,17 +127,33 @@
       var backdrop = modal.querySelector('.image-lightbox-backdrop');
 
       function closeModal() {
-        modal.classList.remove('active');
+        modal.classList.remove('active', 'zoomed');
+        modal.scrollTop = 0;
+        modal.scrollLeft = 0;
+        document.body.style.overflow = '';
         modalImg.src = '';
         if (modalCaption) modalCaption.textContent = '';
       }
 
       function openModal(src, caption) {
+        modal.classList.remove('zoomed');
+        modal.scrollTop = 0;
+        modal.scrollLeft = 0;
         modalImg.src = src;
         modalImg.alt = caption || '';
         if (modalCaption) modalCaption.textContent = caption || '';
         modal.classList.add('active');
+        document.body.style.overflow = 'hidden';
       }
+
+      modalImg.addEventListener('click', function(e) {
+        e.stopPropagation();
+        var isZoomed = modal.classList.toggle('zoomed');
+        if (!isZoomed) {
+          modal.scrollTop = 0;
+          modal.scrollLeft = 0;
+        }
+      });
 
       document.addEventListener('click', function(e) {
         var link = e.target.closest('.post a, .page a, .photo-card-link, .photo-grid a, .photo-mosaic a, .photo-tile');
