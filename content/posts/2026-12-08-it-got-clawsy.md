@@ -4,7 +4,7 @@ Slug: it-got-clawsy
 Category: blog
 Tags: 
 
-continuing with some poor-mans video-gaming by checking out MKIceanDFire's playthrough of wolverine for ps5.
+continuing with some poor-mans video-gaming by checking out MKIceAndFire's playthrough of wolverine for ps5.
 
 <div class="video-container">
   <iframe
