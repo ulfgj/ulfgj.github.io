@@ -5,3 +5,5 @@ Category: blog
 Tags: 
 
 ![i was hungry... so?]({static}/images/posts/dufus-lunch.png "i was hungry... so? tssk.")
+
+![the followup...]({static}/images/posts/dufus-lunch-followup.png){.tn}
